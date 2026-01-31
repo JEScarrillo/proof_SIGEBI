@@ -1,0 +1,249 @@
+
+/*///////////////////////// Style Tablas ////////////////////////////////////*/
+
+.table-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.table-actions{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-search,
+.filter-pages,
+.filter-status{
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+.form-section_select,
+.form-section_imput{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+.input-text{
+    width: 95%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+ 
+.data-table {
+    min-width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.data-table thead {
+    background: #f1f3f6;
+}
+
+.data-table th,
+.data-table td {
+    padding: 10px;
+    text-align: center;
+    max-width: 200px;
+    word-wrap: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Muestra ... */
+}
+
+.data-table tbody tr {
+    border-bottom: 1px solid #eee;
+}
+
+.data-table tbody tr:hover {
+    background: #f9fbff;
+}
+
+.btn-clear{
+    background: var(--color-primary);
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: #fff;
+}
+
+.badge.open {background: #e67e22;}
+.badge.process {background: #3498db;}
+.badge.closed {background: #2ecc71;}
+
+.table-pagination{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.table-pagination span{
+    padding: 0 10px;
+}
+
+.table-pagination .table-rpp{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    min-width: 150px;
+}
+
+.table-moving{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 0.5px solid #ccc;
+    border-radius: var(--radius);
+    max-height: 40px;
+}
+
+.table-moving button{
+    height: 100%;
+    width: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+/*///////////////////////// Style Tablas ////////////////////////////////////*/
+/* ///////////////// STYLE FORMULARIO//////////////////// */
+.form-section{
+    flex: 7;
+    min-width: 70px;
+    background: #fff;
+    padding: 20px 50px;
+    border-radius: var(--radius);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.right-wrapper .form-section{
+    margin-left: 10px;
+    max-height: 150px;
+}
+
+ .form-section_card{
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0;
+ }
+
+ .form-section_card--text{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+ }
+
+ .form-section_card--text textarea{
+    box-sizing: border-box;
+    width: 100%;
+    height: 100px;
+    resize: none;
+ }
+
+ .form-section_card div{
+    display: flex;
+    align-items: center;
+    width: 100%;
+ }
+
+ .form-section_card label{
+    display: inline-block;
+    width: 110px;
+    margin: 0 10px;
+ }
+ 
+ .report-form__card--full{
+     margin: 15px 0;
+ }
+ 
+ .report-form__checkbox-group{
+     align-items:center ;
+     display: flex;
+     flex-direction: row;
+ }
+
+ .report-form__checkbox-group div{
+     display: flex;
+     flex-direction: row;
+ }
+ 
+.report-form__checkbox-group .form-checkbox{
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+    max-width: 110px;
+}
+
+.report-form__checkbox-group .form-checkbox input{
+    margin: 0 5px;
+}
+
+.report-form__card--full div label{
+    display: inline-block;
+    width: 180px;
+}
+
+.report-form__card--full div .form-section_imput{
+    max-width: 250px;
+}
+
+.form-section h2{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.right-wrapper {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media(max-width:700px){
+    .report-form__checkbox-group{
+        align-items:start;
+        display: flex;
+        flex-direction: column;
+    }
+}
+    
+@media (max-width:1020px){
+    .right-wrapper{
+            display: none;
+        }
+    .form-section{
+        margin: 10px;
+    }
+}
+
+@media (max-width:780px){
+
+    .form-section_card{
+        flex-direction: column;
+    }
+
+}
+/* ///////////////// STYLE FORMULARIO//////////////////// */
